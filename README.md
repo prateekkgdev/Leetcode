@@ -24,6 +24,7 @@
 | [0496-next-greater-element-i](https://github.com/Prateek-0000/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Prateek-0000/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/Prateek-0000/Leetcode/tree/master/0542-01-matrix) |
+| [0721-accounts-merge](https://github.com/Prateek-0000/Leetcode/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/Prateek-0000/Leetcode/tree/master/0735-asteroid-collision) |
 | [0778-swim-in-rising-water](https://github.com/Prateek-0000/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [0860-lemonade-change](https://github.com/Prateek-0000/Leetcode/tree/master/0860-lemonade-change) |
@@ -78,6 +79,7 @@
 | [0460-lfu-cache](https://github.com/Prateek-0000/Leetcode/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/Prateek-0000/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/Prateek-0000/Leetcode/tree/master/0721-accounts-merge) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Prateek-0000/Leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/Prateek-0000/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Prateek-0000/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
@@ -125,6 +127,7 @@
 | [0402-remove-k-digits](https://github.com/Prateek-0000/Leetcode/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Prateek-0000/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/Prateek-0000/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0721-accounts-merge](https://github.com/Prateek-0000/Leetcode/tree/master/0721-accounts-merge) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Prateek-0000/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Prateek-0000/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Stack
@@ -287,6 +290,7 @@
 | [0056-merge-intervals](https://github.com/Prateek-0000/Leetcode/tree/master/0056-merge-intervals) |
 | [0435-non-overlapping-intervals](https://github.com/Prateek-0000/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Prateek-0000/Leetcode/tree/master/0455-assign-cookies) |
+| [0721-accounts-merge](https://github.com/Prateek-0000/Leetcode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Prateek-0000/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/Prateek-0000/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -365,6 +369,7 @@
 | [0547-number-of-provinces](https://github.com/Prateek-0000/Leetcode/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Prateek-0000/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/Prateek-0000/Leetcode/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Prateek-0000/Leetcode/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Prateek-0000/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Prateek-0000/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -429,6 +434,7 @@
 | [0547-number-of-provinces](https://github.com/Prateek-0000/Leetcode/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Prateek-0000/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/Prateek-0000/Leetcode/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Prateek-0000/Leetcode/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Prateek-0000/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Prateek-0000/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -483,6 +489,7 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/Prateek-0000/Leetcode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Prateek-0000/Leetcode/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/Prateek-0000/Leetcode/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/Prateek-0000/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [1020-number-of-enclaves](https://github.com/Prateek-0000/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Prateek-0000/Leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
