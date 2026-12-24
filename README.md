@@ -107,6 +107,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/Prateek-0000/Leetcode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/Prateek-0000/Leetcode/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/Prateek-0000/Leetcode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Prateek-0000/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Prateek-0000/Leetcode/tree/master/0231-power-of-two) |
 | [0282-expression-add-operators](https://github.com/Prateek-0000/Leetcode/tree/master/0282-expression-add-operators) |
@@ -204,6 +205,7 @@
 | [0042-trapping-rain-water](https://github.com/Prateek-0000/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Prateek-0000/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Prateek-0000/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Prateek-0000/Leetcode/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Prateek-0000/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/Prateek-0000/Leetcode/tree/master/0542-01-matrix) |
@@ -581,4 +583,8 @@
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/Prateek-0000/Leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Prateek-0000/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
