@@ -14,6 +14,7 @@
 | [0078-subsets](https://github.com/Prateek-0000/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Prateek-0000/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0120-triangle](https://github.com/Prateek-0000/Leetcode/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/Prateek-0000/Leetcode/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Prateek-0000/Leetcode/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Prateek-0000/Leetcode/tree/master/0136-single-number) |
@@ -216,6 +217,7 @@
 | [0062-unique-paths](https://github.com/Prateek-0000/Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Prateek-0000/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Prateek-0000/Leetcode/tree/master/0070-climbing-stairs) |
+| [0120-triangle](https://github.com/Prateek-0000/Leetcode/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Prateek-0000/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/Prateek-0000/Leetcode/tree/master/0542-01-matrix) |
