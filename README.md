@@ -55,6 +55,7 @@
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Prateek-0000/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3842-toggle-light-bulbs](https://github.com/Prateek-0000/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Prateek-0000/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Prateek-0000/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
@@ -305,6 +306,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/Prateek-0000/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Prateek-0000/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Prateek-0000/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Prateek-0000/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
