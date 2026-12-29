@@ -56,6 +56,7 @@
 | [1631-path-with-minimum-effort](https://github.com/Prateek-0000/Leetcode/tree/master/1631-path-with-minimum-effort) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Prateek-0000/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2104-sum-of-subarray-ranges](https://github.com/Prateek-0000/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prateek-0000/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Prateek-0000/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3842-toggle-light-bulbs](https://github.com/Prateek-0000/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Prateek-0000/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -79,6 +80,7 @@
 | [0260-single-number-iii](https://github.com/Prateek-0000/Leetcode/tree/master/0260-single-number-iii) |
 | [1486-xor-operation-in-an-array](https://github.com/Prateek-0000/Leetcode/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Prateek-0000/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prateek-0000/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Hash Table
 |  |
 | ------- |
@@ -248,6 +250,7 @@
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1463-cherry-pickup-ii](https://github.com/Prateek-0000/Leetcode/tree/master/1463-cherry-pickup-ii) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Prateek-0000/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prateek-0000/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Greedy
 |  |
 | ------- |
@@ -557,6 +560,7 @@
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Prateek-0000/Leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Prateek-0000/Leetcode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Prateek-0000/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prateek-0000/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
@@ -564,6 +568,7 @@
 | [0210-course-schedule-ii](https://github.com/Prateek-0000/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Prateek-0000/Leetcode/tree/master/0802-find-eventual-safe-states) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Prateek-0000/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prateek-0000/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -628,4 +633,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Prateek-0000/Leetcode/tree/master/0062-unique-paths) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prateek-0000/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
