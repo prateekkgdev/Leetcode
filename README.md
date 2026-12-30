@@ -56,6 +56,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Prateek-0000/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/Prateek-0000/Leetcode/tree/master/1631-path-with-minimum-effort) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Prateek-0000/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Prateek-0000/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Prateek-0000/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prateek-0000/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Prateek-0000/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -104,6 +105,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/Prateek-0000/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Prateek-0000/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Prateek-0000/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Prateek-0000/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Prateek-0000/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
@@ -156,6 +158,7 @@
 | [0721-accounts-merge](https://github.com/Prateek-0000/Leetcode/tree/master/0721-accounts-merge) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Prateek-0000/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Prateek-0000/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Prateek-0000/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Prateek-0000/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
@@ -325,6 +328,7 @@
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Prateek-0000/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Prateek-0000/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Recursion
 |  |
 | ------- |
