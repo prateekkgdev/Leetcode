@@ -315,6 +315,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/prateek-kumar-gupta/Leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Prateek-0000/Leetcode/tree/master/0278-first-bad-version) |
 | [0778-swim-in-rising-water](https://github.com/Prateek-0000/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [1004-max-consecutive-ones-iii](https://github.com/Prateek-0000/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/Prateek-0000/Leetcode/tree/master/1631-path-with-minimum-effort) |
@@ -655,4 +656,8 @@
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Prateek-0000/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Prateek-0000/Leetcode/tree/master/1049-last-stone-weight-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Prateek-0000/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
